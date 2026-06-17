@@ -1,0 +1,27 @@
+# ---- secrets — NEVER commit (operator keys, API keys) ----
+.env
+.env.*
+!.env.example
+*.local.json
+
+# ---- dependencies ----
+node_modules/
+
+# ---- build output / caches ----
+dist/
+build/
+.vite/
+*.tsbuildinfo
+
+# ---- Move: compiled output + local publish records ----
+move/build/
+move/Published.toml
+**/Pub.*.toml
+
+# ---- deploy output (regenerate with deploy/publish.sh) ----
+deploy/config.json
+
+# ---- logs / OS cruft ----
+*.log
+.DS_Store
+Thumbs.db

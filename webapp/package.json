@@ -1,0 +1,28 @@
+{
+  "name": "@sealed-bid/webapp",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc && vite build",
+    "typecheck": "tsc --noEmit",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "@mysten/bcs": "^1",
+    "@mysten/seal": "^1.2.0",
+    "@mysten/sui": "^2.18.0",
+    "@sealed-bid/sdk": "file:../packages/sdk",
+    "react": "^18",
+    "react-dom": "^18"
+  },
+  "devDependencies": {
+    "@types/node": "^22",
+    "@types/react": "^18",
+    "@types/react-dom": "^18",
+    "@vitejs/plugin-react": "^4",
+    "typescript": "^5",
+    "vite": "^5"
+  }
+}

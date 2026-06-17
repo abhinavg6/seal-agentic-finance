@@ -1,0 +1,26 @@
+{
+  "name": "@sealed-bid/sdk",
+  "version": "0.1.0",
+  "description": "TypeScript SDK for the Sealed-Bid Commitment Auction (Sui + Seal MPC, testnet).",
+  "type": "module",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "exports": {
+    ".": "./src/index.ts"
+  },
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "build": "tsc",
+    "integration": "tsx test/integration.ts"
+  },
+  "dependencies": {
+    "@mysten/bcs": "^1",
+    "@mysten/seal": "^1.2.0",
+    "@mysten/sui": "^2.18.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22",
+    "tsx": "^4",
+    "typescript": "^5"
+  }
+}

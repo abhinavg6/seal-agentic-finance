@@ -1,0 +1,17 @@
+[package]
+name = "sealed_bid_auction"
+edition = "2024.beta"
+license = "Apache-2.0"
+
+# New-style manifest (Sui CLI >= 1.63). Sui + MoveStdlib are implicit
+# dependencies — do NOT list them explicitly; the package manager version-unifies
+# them across the graph (this is what resolves the earlier 0x1/0x2 diamond
+# conflicts with Seal's own framework pins). No [addresses] section: the package's
+# own name (`sealed_bid_auction`) is its address namespace, and `seal`'s address
+# comes from the dependency below.
+#
+# Publishing: the new system writes published ids to Published.toml (per env).
+# To build/test/publish against the on-chain testnet Seal, this source dep is
+# sufficient for typechecking; see ../docs/SEAL-INTEGRATION.md.
+[dependencies]
+seal = { git = "https://github.com/MystenLabs/seal.git", subdir = "move/seal", rev = "main" }
